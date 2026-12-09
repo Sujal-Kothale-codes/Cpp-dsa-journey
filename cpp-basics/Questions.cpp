@@ -1,47 +1,73 @@
-//program to check even or odd ?
+                                //Sum of number 1 to N
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int num;
+//     int sum=0;
+//     cout<<"Enter Number";
+//     cin>>num;
+//      for(int i=1;i<=num;i++){
+//         sum+=i;
+//      }
+//      cout<<"Sum : "<<sum<<endl;
+//      return 0;
+// }
+
+                                //sum of odd number 1 to N
+  
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int num;
+//     int Odd_sum=0;
+//     cout<<"Enter Number";
+//     cin>>num;
+//      for(int i=1;i<=num;i++){
+//         if(i%2 != 0 ){
+//              Odd_sum+=i;
+//         }
+//      }
+//      cout<<"Sum : "<<Odd_sum<<endl;
+//      return 0;
+//     }
+
+                                //sum of Even number 1 to N
+  
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int num;
+//     int Even_sum=0;
+//     cout<<"Enter Number";
+//     cin>>num;
+//      for(int i=1;i<=num;i++){
+//         if(i%2 == 0 ){
+//              Even_sum+=i;
+//         }
+//      }
+//      cout<<"Sum : "<<Even_sum<<endl;
+//      return 0;
+//     }
+
+                               //Check the Number is prime or not
 
 // #include <iostream>
 // using namespace std;
 // int main(){
 //     int num;
-//     cout<<"Enter the Number to find :";
+//     cout<<"Enter the Number to Check :";
 //     cin>>num;
-
-//     if(num%2){
-//         cout<<"It is A EVEN Number!";
+//     bool isprime=true;
+//     for (int i=2;i<=num;i++){
+//         if(num%i == 0){
+//             isprime=false;
+//             break;
+//         }
+//     }
+//     if (isprime == true){
+//         cout<<"prime Number! \n ";
 //     }else{
-//         cout<<"It is a ODD Number!";
+//         cout<<"Not A prime Number!";
 //     }
 //     return 0;
-
-// }
-
-//Program to find the charcater is lower or upper?
-// #include<iostream>
-// using namespace std;
-// int main (){
-//     char  ch ;
-//     cout<<"Enter charcter to check!";
-//     cin >> ch ;
-    
-//     if(ch>='a' && ch<='z'){
-//         cout<<"It is a lower charcter";
-//     }else{
-//         cout<<"It is a upper charcter";
-//     }
-// }
-
-//Program to find the charcater is lower or upper using ascii value?
-// #include<iostream>
-// using namespace std;
-// int main (){
-//     char  ch ;
-//     cout<<"Enter charcter to check!";
-//     cin >> ch ;
-    
-//     if(ch>=65 && ch<=90){
-//         cout<<"It is a lower charcter";
-//     }else{
-//         cout<<"It is a upper charcter";
-//     }
 // }
